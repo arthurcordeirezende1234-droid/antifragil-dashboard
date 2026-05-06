@@ -162,7 +162,7 @@ st.plotly_chart(fig_cmp, use_container_width=True)
 # =========================
 
 st.markdown("## 📐 Modelo Matemático")
-:contentReference[oaicite:0]{index=0}
+r"M = P(1+i)^t + A \frac{(1+i)^t - 1}{i}"
 
 # =========================
 # 🚨 ALERTAS INTELIGENTES
