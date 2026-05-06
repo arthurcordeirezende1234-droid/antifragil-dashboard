@@ -1,3 +1,7 @@
+import streamlit as st
+import pandas as pd
+import plotly.express as px
+
 # =========================
 # 🎨 TEMA ESCURO (BLOOMBERG STYLE)
 # =========================
@@ -162,7 +166,7 @@ st.plotly_chart(fig_cmp, use_container_width=True)
 # =========================
 
 st.markdown("## 📐 Modelo Matemático")
-r"M = P(1+i)^t + A \frac{(1+i)^t - 1}{i}"
+st.latex(r"M = P(1+i)^t + A \frac{(1+i)^t - 1}{i}")
 
 # =========================
 # 🚨 ALERTAS INTELIGENTES
